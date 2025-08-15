@@ -1,0 +1,27 @@
+version: '3.9'
+services:
+  backend:
+    build:
+      context: ./CelebrityApp/CelebrityApp
+      dockerfile: Dockerfile
+    ports:
+      - "5000:5000"
+    environment:
+      - ASPNETCORE_URLS=http://+:5000
+    networks:
+      - celeb-net
+
+  frontend:
+    build:
+      context: ./celebrity-app-ui
+      dockerfile: Dockerfile
+    ports:
+      - "4200:80"
+    depends_on:
+      - backend
+    networks:
+      - celeb-net
+
+networks:
+  celeb-net:
+    driver: bridge

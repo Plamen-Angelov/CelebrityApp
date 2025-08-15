@@ -1,0 +1,199 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|c:\\users\\plamen.angelov\\source\\repos\\celebrity app\\celebrityapp\\celebrityapp\\validators\\celebrityupdaterequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|solutionrelative:celebrityapp\\validators\\celebrityupdaterequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|c:\\users\\plamen.angelov\\source\\repos\\celebrity app\\celebrityapp\\celebrityapp\\common\\constants\\scrapingconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|solutionrelative:celebrityapp\\common\\constants\\scrapingconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|c:\\users\\plamen.angelov\\source\\repos\\celebrity app\\celebrityapp\\celebrityapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|solutionrelative:celebrityapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|c:\\users\\plamen.angelov\\source\\repos\\celebrity app\\celebrityapp\\celebrityapp\\services\\icelebrityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|solutionrelative:celebrityapp\\services\\icelebrityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|c:\\users\\plamen.angelov\\source\\repos\\celebrity app\\celebrityapp\\celebrityapp\\services\\celebrityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|solutionrelative:celebrityapp\\services\\celebrityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|c:\\users\\plamen.angelov\\source\\repos\\celebrity app\\celebrityapp\\celebrityapp\\controllers\\celebritiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|solutionrelative:celebrityapp\\controllers\\celebritiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|c:\\users\\plamen.angelov\\source\\repos\\celebrity app\\celebrityapp\\celebrityapp\\scraper\\scraperservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|solutionrelative:celebrityapp\\scraper\\scraperservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|c:\\users\\plamen.angelov\\source\\repos\\celebrity app\\celebrityapp\\celebrityapp\\scraper\\iscraperservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|solutionrelative:celebrityapp\\scraper\\iscraperservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|c:\\users\\plamen.angelov\\source\\repos\\celebrity app\\celebrityapp\\celebrityapp\\models\\celebrityupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|solutionrelative:celebrityapp\\models\\celebrityupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|c:\\users\\plamen.angelov\\source\\repos\\celebrity app\\celebrityapp\\celebrityapp\\models\\celebrity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|solutionrelative:celebrityapp\\models\\celebrity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|c:\\users\\plamen.angelov\\source\\repos\\celebrity app\\celebrityapp\\celebrityapp\\celebrityapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4325FBE2-754B-43D8-85A7-E4DF0527C572}|CelebrityApp\\CelebrityApp.csproj|solutionrelative:celebrityapp\\celebrityapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ScrapingConstants.cs",
+              "DocumentMoniker": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\Common\\Constants\\ScrapingConstants.cs",
+              "RelativeDocumentMoniker": "CelebrityApp\\Common\\Constants\\ScrapingConstants.cs",
+              "ToolTip": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\Common\\Constants\\ScrapingConstants.cs",
+              "RelativeToolTip": "CelebrityApp\\Common\\Constants\\ScrapingConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T07:00:06.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CelebrityApp.csproj",
+              "DocumentMoniker": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\CelebrityApp.csproj",
+              "RelativeDocumentMoniker": "CelebrityApp\\CelebrityApp.csproj",
+              "ToolTip": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\CelebrityApp.csproj",
+              "RelativeToolTip": "CelebrityApp\\CelebrityApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-15T06:57:33.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CelebrityUpdateRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\Validators\\CelebrityUpdateRequestValidator.cs",
+              "RelativeDocumentMoniker": "CelebrityApp\\Validators\\CelebrityUpdateRequestValidator.cs",
+              "ToolTip": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\Validators\\CelebrityUpdateRequestValidator.cs",
+              "RelativeToolTip": "CelebrityApp\\Validators\\CelebrityUpdateRequestValidator.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBoAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T07:02:10.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CelebrityService.cs",
+              "DocumentMoniker": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\Services\\CelebrityService.cs",
+              "RelativeDocumentMoniker": "CelebrityApp\\Services\\CelebrityService.cs",
+              "ToolTip": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\Services\\CelebrityService.cs",
+              "RelativeToolTip": "CelebrityApp\\Services\\CelebrityService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAL0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:25:31.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ScraperService.cs",
+              "DocumentMoniker": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\Scraper\\ScraperService.cs",
+              "RelativeDocumentMoniker": "CelebrityApp\\Scraper\\ScraperService.cs",
+              "ToolTip": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\Scraper\\ScraperService.cs",
+              "RelativeToolTip": "CelebrityApp\\Scraper\\ScraperService.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAgwLgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T13:25:39.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CelebritiesController.cs",
+              "DocumentMoniker": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\Controllers\\CelebritiesController.cs",
+              "RelativeDocumentMoniker": "CelebrityApp\\Controllers\\CelebritiesController.cs",
+              "ToolTip": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\Controllers\\CelebritiesController.cs",
+              "RelativeToolTip": "CelebrityApp\\Controllers\\CelebritiesController.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAowH4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T13:44:44.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IScraperService.cs",
+              "DocumentMoniker": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\Scraper\\IScraperService.cs",
+              "RelativeDocumentMoniker": "CelebrityApp\\Scraper\\IScraperService.cs",
+              "ToolTip": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\Scraper\\IScraperService.cs",
+              "RelativeToolTip": "CelebrityApp\\Scraper\\IScraperService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T13:24:28.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\Program.cs",
+              "RelativeDocumentMoniker": "CelebrityApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\Program.cs",
+              "RelativeToolTip": "CelebrityApp\\Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:35:41.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ICelebrityService.cs",
+              "DocumentMoniker": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\Services\\ICelebrityService.cs",
+              "RelativeDocumentMoniker": "CelebrityApp\\Services\\ICelebrityService.cs",
+              "ToolTip": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\Services\\ICelebrityService.cs",
+              "RelativeToolTip": "CelebrityApp\\Services\\ICelebrityService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:24:59.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CelebrityUpdateRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\Models\\CelebrityUpdateRequest.cs",
+              "RelativeDocumentMoniker": "CelebrityApp\\Models\\CelebrityUpdateRequest.cs",
+              "ToolTip": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\Models\\CelebrityUpdateRequest.cs",
+              "RelativeToolTip": "CelebrityApp\\Models\\CelebrityUpdateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:21:12.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Celebrity.cs",
+              "DocumentMoniker": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\Models\\Celebrity.cs",
+              "RelativeDocumentMoniker": "CelebrityApp\\Models\\Celebrity.cs",
+              "ToolTip": "C:\\Users\\Plamen.Angelov\\source\\repos\\Celebrity App\\CelebrityApp\\CelebrityApp\\Models\\Celebrity.cs",
+              "RelativeToolTip": "CelebrityApp\\Models\\Celebrity.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:17:58.902Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+@CelebrityApp_HostAddress = http://localhost:5171
+
+GET {{CelebrityApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
